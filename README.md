@@ -19,17 +19,16 @@ WebGL2（FBO / ピンポンバッファ）を用いた、Wallpaper Engine 向け
 
 ```text
 ├── README.md
-└── fluid-wallpaper/
-    ├── index.html
-    ├── main.js
-    ├── project.json
-    └── shaders/
-        ├── base.vert
-        ├── splat.frag
-        ├── advect.frag
-        ├── update.frag
-        ├── render.vert
-        └── render.frag
+├── index.html
+├── main.js
+├── project.json
+└── shaders/
+     ├── base.vert
+     ├── splat.frag
+     ├── advect.frag
+     ├── update.frag
+     ├── render.vert
+     └── render.frag
 ```
 
 ## 使い方（Wallpaper Engine への導入）
