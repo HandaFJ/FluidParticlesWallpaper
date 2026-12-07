@@ -1,6 +1,10 @@
 # WebGL Fluid Particles Wallpaper (Wallpaper Engine)
 
-![](./image/app.jpg)
+
+
+https://github.com/user-attachments/assets/2044573d-7773-4687-83df-a96dff2f1c32
+
+
 
 WebGL2（FBO / ピンポンバッファ）を用いた、Wallpaper Engine 向けの軽量な流体風パーティクルWeb壁紙です。マウス操作に反応して滑らかに流れ、時間が経つと元の配置へじわじわと戻ります。
 
